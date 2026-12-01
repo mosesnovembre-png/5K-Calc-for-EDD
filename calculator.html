@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>5k Calculator</title>
+    <link rel="stylesheet" type="text/css" href="calculator.css">
+    <base target="_blank">
+</head>
+<body>
+
+<h1>5k Calculator</h1>
+
+<a href="https://www.milesplit.com/">Click Here For Your 5K Race Time History</a>
+<br>
+<b></b>
+<a href="https://www.wunderground.com/ ">Click here for Weather Tracker</a>
+<br><br>
+
+5k Time (mm:ss): <input id="time">
+<br><br>
+<div class="course-container">
+
+<div class="course-section">
+<b>Course Condtions of that 5k Time</b><br>
+temp (F): <input id="temp1"><br>
+humidity (%): <input id="h1"><br>
+sky:
+<select id="sky1">
+<option>clear</option>
+<option>partly cloudy</option>
+<option>overcast</option>
+<option>light rain</option>
+<option>steady rain</option>
+<option>snowing</option>
+<option>heavy rain</option>
+</select><br>
+wind type:
+<select id="windtype1">
+<option>none</option>
+<option>loop</option>
+<option>headwind</option>
+<option>tailwind</option>
+</select><br>
+wind speed (mph): <input id="wind1"><br>
+pressure (inHg): <input id="pressure1"><br>
+elevation (ft): <input id="elev1"><br>
+incline per lap (ft): <input id="incline1"><br>
+max incline %: <input id="maxup1"><br>
+decline per lap (ft): <input id="decline1"><br>
+max decline %: <input id="maxdown1"><br>
+laps: <input id="laps1"><br>
+surface:
+<select id="surface1">
+<option>pavement</option>
+<option>packed dirt</option>
+<option>short grass</option>
+<option>long grass</option>
+<option>wet grass</option>
+<option>snow</option>
+<option>mud</option>
+<option>sand</option>
+</select>
+
+</div>
+
+<div class="course-section">
+
+<b>New Course</b><br>
+temp (F): <input id="temp2"><br>
+humidity (%): <input id="h2"><br>
+sky:
+<select id="sky2">
+<option>clear</option>
+<option>partly cloudy</option>
+<option>overcast</option>
+<option>light rain</option>
+<option>steady rain</option>
+<option>snowing</option>
+<option>heavy rain</option>
+</select><br>
+wind type:
+<select id="windtype2">
+<option>none</option>
+<option>loop</option>
+<option>headwind</option>
+<option>tailwind</option>
+</select><br>
+wind speed (mph): <input id="wind2"><br>
+pressure (inHg): <input id="pressure2"><br>
+elevation (ft): <input id="elev2"><br>
+incline per lap (ft): <input id="incline2"><br>
+max incline %: <input id="maxup2"><br>
+decline per lap (ft): <input id="decline2"><br>
+max decline %: <input id="maxdown2"><br>
+laps: <input id="laps2"><br>
+surface:
+<select id="surface2">
+<option>pavement</option>
+<option>packed dirt</option>
+<option>short grass</option>
+<option>long grass</option>
+<option>wet grass</option>
+<option>snow</option>
+<option>mud</option>
+<option>sand</option>
+</select>
+
+</div>
+
+</div>
+
+<br><br>
+
+<button onclick="Estimate()">Estimate</button>
+<p id="answer"></p>
+
+<script src="calculator.js"></script>
+</body>
+</html>
