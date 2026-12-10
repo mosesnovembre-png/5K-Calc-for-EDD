@@ -4,7 +4,7 @@ function Estimate() {
 
 var runtime = document.getElementById("time").value;
 if (runtime == "") {
-alert("Put you time in the box please");
+alert("Put your time in the box please");
 return;
 }
 
